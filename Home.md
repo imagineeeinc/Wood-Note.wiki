@@ -1,5 +1,5 @@
-# Welcome to the DEV-NOTE wiki!
-## What is DEV Note
+# Welcome to the Wood-NOTE wiki!
+## What is Wood Note
 
 Well its a minimalist, smart Note pad app. And Is built for the web with web technoligies.
 
