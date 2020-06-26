@@ -5,4 +5,14 @@ Well its a minimalist, smart Note pad app. And Is built for the web with web tec
 
 ## What Technologies are being used?
 
-Well it uses Vanilla Html, css & Javascript and [FileSaver.js](https://github.com/eligrey/FileSaver.js/)  
+Well it uses Vanilla Html, css & Javascript and [FileSaver.js](https://github.com/eligrey/FileSaver.js/)
+
+# Is this being developed?
+
+Well yes its being developed constantly
+
+# Is it for download for any device?
+
+Well half yes and know.
+
+Well since the [1.3.0](https://github.com/imagineeeinc/Wood-Note/releases/tag/1.3.0) update(the progressive web app update) you can install it locally on to your system, If your browser supports it.
