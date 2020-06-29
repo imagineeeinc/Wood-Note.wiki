@@ -11,6 +11,6 @@ If you do not know all this terms, well think it as a application in application
 
 ## Application built for your system so you can use offline
 
-Now you might be thinking, well it is a PWA, so I can install it from my browser, Yes.
+Now you might be thinking, well Wood Note is a PWA, so I can install it from my browser, Yes.
 
 BUT, it depends on your browser for resources, where as executable built for your system means fully independent. keep a look out for that in future updates.
