@@ -3,6 +3,10 @@
 
 Well its a minimalist, smart Note pad app. And Is built for the web with web technoligies.
 
+# NEW APPS
+
+The new [Wood Clock](https://imagineeeinc.github.io/Wood-Clock/), a clean time keeping device now in your web browser might come to Wood Note.
+
 ## What Technologies are being used?
 
 Well it uses Vanilla Html, css & Javascript and [FileSaver.js](https://github.com/eligrey/FileSaver.js/)
