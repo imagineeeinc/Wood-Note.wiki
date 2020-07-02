@@ -6,6 +6,7 @@ Well its a minimalist, smart Note pad app. And Is built for the web with web tec
 # NEW APPS
 
 The New [Wood Clock](https://imagineeeinc.github.io/Wood-Clock/), a clean time keeping device now in your web browser might come to Wood Note.
+
 The New [Wood WebBox](https://imagineeeinc.github.io/Wood-WebBox/) is here, a new web based JS and HTML PlayGround, that works on your phone.
 
 ## What Technologies are being used?
