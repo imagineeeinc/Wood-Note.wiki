@@ -15,6 +15,12 @@ The New [Wood To Do](https://imagineeeinc.github.io/Wood-ToDo/), is here, a new 
 
 Well it uses Vanilla Html, css & Javascript and [FileSaver.js](https://github.com/eligrey/FileSaver.js/)
 
+## Want to hack or modify the code?
+
+If You want to hack the code in the web app [Go Here](https://github.com/imagineeeinc/Wood-Note/wiki/Hacking-Wood-Note--Modifying-Wood-Note#Hacking)
+
+Or if you want to modify by using the source code [Go Here](https://github.com/imagineeeinc/Wood-Note/wiki/Hacking-Wood-Note--Modifying-Wood-Note#Modifying)
+
 # Is this being developed?
 
 Well yes its being developed constantly
