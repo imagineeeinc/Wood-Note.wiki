@@ -21,12 +21,8 @@ If You want to hack the code in the web app [Go Here](https://github.com/imagine
 
 Or if you want to modify by using the source code [Go Here](https://github.com/imagineeeinc/Wood-Note/wiki/Hacking-Wood-Note--Modifying-Wood-Note#Modifying)
 
-# Is this being developed?
-
-Well yes its being developed constantly
-
 # Is it for download for any device?
 
 Well half yes and no.
 
-Well since the [1.3.0](https://github.com/imagineeeinc/Wood-Note/releases/tag/1.3.0) update(the progressive web app update) you can install it locally on to your system, If your browser supports it, but its not for separate download.
+Well since the [1.3.0](https://github.com/imagineeeinc/Wood-Note/releases/tag/1.3.0) update(the progressive web app update) you can install it locally on to your system, If your browser supports it, but its not for separate download, and since [3.4.5](https://github.com/imagineeeinc/Wood-Note/releases/tag/3.4.5)it is even better
