@@ -13,7 +13,7 @@ The New [Wood To Do](https://imagineeeinc.github.io/Wood-ToDo/), is here, a new 
 
 ## What Technologies are being used?
 
-Well it uses Vanilla Html, css & Javascript and [FileSaver.js](https://github.com/eligrey/FileSaver.js/)
+Well it uses Vanilla Html, css & Javascript
 
 ## Want to hack or modify the code?
 
