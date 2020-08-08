@@ -9,7 +9,7 @@ The New [Wood Clock](https://imagineeeinc.github.io/Wood-Clock/), a clean time k
 
 The New [Wood WebBox](https://imagineeeinc.github.io/Wood-WebBox/) is here, a new web based JS and HTML PlayGround, that works on your phone.
 
-The New [Wood To Do](https://imagineeeinc.github.io/Wood-ToDo/), is here, a new clean, sleek to do app is available
+The New [Wood To Do](https://imagineeeinc.github.io/Wood-ToDo/), is here, a new clean, sleek to do app is available (Currently broken)
 
 ## What Technologies are being used?
 
