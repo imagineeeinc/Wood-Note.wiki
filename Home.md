@@ -1,4 +1,5 @@
 # Welcome to the Wood-NOTE wiki!
+⚠️Wood note is shutting down, It is know being replaced with a more robust notebook app called [paperclip](https://paper-clip.web.app)
 ## What is Wood Note
 
 Well its a minimalist, smart Note pad app. And Is built for the web with web technoligies.
